@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T23:41:07.053649+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "Building the next cognitive network",
+        "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with pot…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Securing the enterprise with AI detection and response",
+        "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Raising the stakes for enterprise networks with AI modernization",
+        "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his rela…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+        "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+        "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+        "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+        "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, an…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, w…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The College Board says SAT test taker data was breached with help from AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition,…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+        "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+        "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+        "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+        "summary": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
+        "link": "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
+        "summary": "GTA 6 players are pulling off perfect heists with creative strategies none of us saw coming.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Hasbro Reveals New Minecraft Editions of Monopoly, Now Available Exclusively at Target",
+        "link": "https://www.ign.com/articles/hasbro-monopoly-minecraft-edition-board-game-announcement",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Dr. Doom Is Getting Yet Another Adidas Shoe — Here's an Exclusive First Look at the Upcoming Sole Play Drop",
+        "link": "https://www.ign.com/articles/avengers-doomsday-x-sole-play-dr-doom-sneaker-collaboration-exclusive-first-look",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage",
+        "link": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
+        "summary": "Deadly Premonition creator Swery says he might have to stop playing GTA 6 because of all the abuse he's getting from NPCs.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
+        "link": "https://www.ign.com/articles/gta-6-new-first-person-glitch-post-patch",
+        "summary": "GTA 6 players have discovered a new first-person glitch just hours after Rockstar patched out the original one.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Dragon Age: The Veilguard Protagonist Rook Was Supposed To Lead a New Trilogy, and the First Game Would Have Actually Been About Solas",
+        "link": "https://www.ign.com/articles/dragon-age-the-veilguard-trilogy-rook",
+        "summary": "Dragon Age: The Veilguard's player character, Rook, was originally envisioned as the lead of a new trilogy, according to former BioWare executive producer Mark Darrah.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion",
+        "link": "https://www.ign.com/articles/100-percent-completed-gta-6-on-xbox",
+        "summary": "It might have only been released on November 19, but people are already 100% completing GTA 6.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Street Fighter Lands on Digital After Disappointing Box Office Run",
+        "link": "https://www.ign.com/articles/how-to-watch-street-fighter-reboot-streaming",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Pokémon Fan's Mom Makes Hand-Painted Van Gogh Pikachu Card, and It's Almost Identical to the Real Thing",
+        "link": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
+        "summary": "A Pokémon fan is going viral after showing off the hand-painted Van Gogh Pikachu card their mother painstakingly created for them.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
+        "link": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
+        "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
+        "link": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
+        "summary": "The Legend of Zelda: Ocarina of Time remake players who somehow went almost 30 years without having the big Sheik reveal spoiled are now seeing it for the first time, and their reactions are priceless.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
+        "link": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
+        "summary": "GTA 6 fans are so enamored by the game’s fashion that they created an entire website cataloguing players' outfits, with one even making a dress up game based on Lucia’s clothes and hairstyles.",
+        "source": "IGN News"
+      },
+      {
+        "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
+        "link": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
+        "summary": "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Blizzard Announces Holly Longdale to Lead New Development Team, Teasing World of Warcraft Expanding Universe",
+        "link": "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe",
+        "summary": "Just a little under a month after WoW Forever launched, former executive producer and vice president of World of Warcraft Holly Longdale has started a new role, leading \"Franchise Development & Strategic Ventures\" at Blizzard. Ion Hazzikostas, formerly senior game director, is taking her place.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Best Buy Confirms It Will Sell 4K Movies Again Following The Odyssey's Home Video Success",
+        "link": "https://www.ign.com/articles/best-buy-confirms-it-will-sell-4k-movies-again-following-the-odysseys-home-video-success",
+        "summary": "Best Buy officially confirms plans to start selling 4K movies once again, just three years after removing physical DVDs from its inventory.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "Is accountability coming for Trump administration's war on science?",
+        "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+        "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Earth just spent a full week above 2° C of warming for the first time",
+        "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+        "summary": "A warming planet crosses a troubling new temperature milestone.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+        "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+        "summary": "\"We made our accounting folks extremely ecstatic.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+        "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Apple launches its first (RED) products in three years",
+        "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+        "summary": "(RED) Apple products return for World AIDS day.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+        "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+        "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+        "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+        "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+        "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+        "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The Star Wars: Starfighter teaser is finally here",
+        "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+        "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+        "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+        "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+        "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+        "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his rela…",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+        "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+        "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Bitcoin price outlook for December: Recovery or more downside?",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-outlook-for-december-recovery-or-more-downside-93CH-5059037",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Cardinal Turns Real-world Assets Into Yield Markets As Season 2 Kicks Off",
+        "link": "https://www.investing.com/news/cryptocurrency-news/cardinal-turns-realworld-assets-into-yield-markets-as-season-2-kicks-off-5056613",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Eli Lilly, ASML, and Shell score highest among BofA’s ‘most important’ global stocks",
+        "link": "https://seekingalpha.com/news/4677914-eli-lilly-asml-and-shell-score-highest-among-bofas-most-important-global-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:49:50.807985+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "Rethinking governance for AI at scale",
+        "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Building for two complementary modes of AI work",
+        "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+        "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "The Download: A renewables power couple and encryption alarm bells",
+        "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Silicon Valley, is this your king?",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Rumors of the encryption AI apocalypse keep coming",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+        "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+        "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "My AI shopping agent failed me on Black Friday",
+        "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+        "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "LinkedIn still has a ton of AI posts",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+        "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, c…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+        "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+        "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+        "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+        "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The head of Zocdoc is preparing for a world without websites",
+        "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+        "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudfl…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Jensen Huang’s Story Keeps Changing",
+        "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+        "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+        "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+        "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Darkshaper Caeser, a Stealth-Action Game Set in Supernatural Ancient Rome, Announced for PC",
+        "link": "https://www.ign.com/articles/darkshaper-caeser-a-stealth-action-game-set-in-supernatural-ancient-rome-announced-for-pc",
+        "summary": "Developer Stormind Games has announced Darkshaper Caesar, a new stealth-action game set in a supernatural version of ancient Rome, where you play as Caesar's adopted son and designated assassin Artemius, who can draw on various light- and dark-shaping powers to aid in his stealthy quests to hunt and…",
+        "source": "IGN News"
+      },
+      {
+        "title": "Here's Why GTA 6's Casinos Are Locked and Prohibit You From Gambling",
+        "link": "https://www.ign.com/articles/gta-6-locked-casino-reason-rockstar-games",
+        "summary": "GTA 6 doesn't allow players to visit any of its massive casinos, but that doesn't mean it will always be that way.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Larian Studios Share New Divinity Details With Promises That It Will Be Even More Massive and Interactive Than Baldur's Gate 3",
+        "link": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+        "summary": "Larian Studios has shared a few exciting updates on Divinity, though there's still no word on a release date just yet.",
+        "source": "IGN News"
+      },
+      {
+        "title": "RAMageddon Seems to Be Coming for Physical Switch Games Now, Too",
+        "link": "https://www.ign.com/articles/ramageddon-seems-to-be-coming-for-physical-switch-games-now-too",
+        "summary": "Over the last year, the price of RAM and SSDs have skyrocketed as companies funnel loads of cash into Hyperscale data centers for AI. And, now, it seems like Nintendo Switch game carts are the next bystander.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Skydance Reportedly Signals That 50% of Staff in US and Canada Could Face Layoffs Following Warner Bros. and Paramount Merger",
+        "link": "https://www.ign.com/articles/skydance-reportedly-signals-that-50-of-staff-in-us-and-canada-could-face-layoffs-following-warner-bros-and-paramount-merger",
+        "summary": "Employees at Skydance are preparing for a huge wave of layoffs, with estimates ranging from 4,500 to a whopping 8,000 jobs potentially being affected.",
+        "source": "IGN News"
+      },
+      {
+        "title": "December 2026's Humble Choice Games Are Now Live, Led By Doom: The Dark Ages",
+        "link": "https://www.ign.com/articles/december-2026s-humble-choice-games-are-now-live-led-by-doom-the-dark-ages",
+        "summary": "The Humble Choice games for December 2026 have been revealed, and they include Doom: The Dark Ages, Echo Point Nova, Neva, and five other games that can be unlocked for $14.99/month.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GameStop Is Auctioning Off Game Informer's Massive Gaming Collection, and Ex-Staff Are Extremely Frustrated About It",
+        "link": "https://www.ign.com/articles/gamestop-is-auctioning-off-game-informers-massive-gaming-collection-and-ex-staff-are-extremely-frustrated-about-it",
+        "summary": "GameStop is auctioning off Game Informer's extensive collection of gaming history for millions of dollars, much to the dismay of ex-staff.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Critical Role Is Making a Live-Action Movie Now",
+        "link": "https://www.ign.com/articles/critical-role-is-making-a-live-action-movie-now",
+        "summary": "Critical Role has been growing for the last few years, and now that it has The Legend of Vox Machina and The Mighty Nein under its belt, it's teaming up with Fox Creator Studios to make a live-action film.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Brotherwise Games Confirms the Future of the Cosmere RPG",
+        "link": "https://www.ign.com/articles/brotherwise-games-confirms-the-future-of-the-cosmere-rpg",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Halo's New Developer Announced by Activision",
+        "link": "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
+        "summary": "Activision has named the development team that will be taking over primary development duties on the Halo franchise after Xbox CEO Asha Sharma took it away from Halo Studios (formerly 343 Industries) and handed it to Activision back in September. Halo will now be made by Methodical Games, a previous…",
+        "source": "IGN News"
+      },
+      {
+        "title": "Baldur's Gate 3 'The Most Perfect Video Game Representation' of D&D, Wizards of the Coast Boss Teases Announcements 'In the Not Too Distant Future'",
+        "link": "https://www.ign.com/articles/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future",
+        "summary": "Baldur's Gate 3 may have come out all the way back in 2023, but Wizards of the Coast still looks at it as an excellent on-ramp to D&D, and even as a substitute when you can't get a table. And it sounds like the company is taking that success and trying to replicate it in future games.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
+        "link": "https://www.ign.com/articles/arc-raiders-game-pass-subscription",
+        "summary": "Extraction shooter Arc Raiders has shadow-dropped on Xbox Game Pass.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
+        "link": "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
+        "summary": "Marvel’s Iron Man game has gotten its first official trailer, along with a 2027 launch window.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Xbox Is Trying To Stop Developers From Letting Players Unlock the Same Achievements Over and Over Again",
+        "link": "https://www.ign.com/articles/xbox-gamerscore-changes-achievement-stacking-banned",
+        "summary": "Xbox aims to stop shovelware games from letting players unlock the same achievements three times to boost their Gamerscore.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Witcher 4 Reveal Teased for The Game Awards 2026",
+        "link": "https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
+        "summary": "CD Projekt Red is ready to show more of The Witcher 4, the Ciri-fronted follow up to one of the best western RPGs ever made. A new teaser confirms it’ll be at The Game Awards 2026 this month.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "The NSA's six steps to prepare for post-quantum cryptography",
+        "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+        "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+        "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+        "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+        "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+        "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Two intact royal tombs discovered in Guatemalan jungle",
+        "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+        "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+        "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+        "summary": "Happy Rocky Day!",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Google gives Googlebook OS some much-needed attention in big December update",
+        "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+        "summary": "Google is addressing several notable pain points in its new laptop OS.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+        "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+        "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+        "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+        "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+        "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+        "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+        "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+        "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Ford issues massive recall after exhaust leaks kill two",
+        "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+        "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+        "summary": "Flock is realizing that mass surveillance has a PR problem.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+        "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+        "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+        "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+        "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Amazon just broke its own record for the largest launch contract in history",
+        "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+        "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+        "source": "Ars Technica"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "summary": "Trump said the pair discussed the economy and the labor market.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "XRP Falls 10% In Selloff",
+        "link": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-selloff-5065208",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18",
+        "link": "https://www.investing.com/news/cryptocurrency-news/margex-launches-1m-tether-gold-xaut-airdrop-campaign-running-through-december-18-5065013",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Ethereum Falls 10% In Selloff",
+        "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-10-in-selloff-5064090",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Torrid forecasts $926M-$931M fiscal 2026 net sales as digital marketing drives customer file growth",
+        "link": "https://seekingalpha.com/news/4679387-torrid-forecasts-926m-931m-fiscal-2026-net-sales-as-digital-marketing-drives-customer-file?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "U.K. government decision on Rosebank oil field likely delayed to 2027",
+        "link": "https://seekingalpha.com/news/4679385-u-k-government-decision-on-rosebank-oil-field-likely-delayed-to-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Here are the major earnings before the open Friday",
+        "link": "https://seekingalpha.com/news/4679107-here-are-the-major-earnings-before-the-open-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

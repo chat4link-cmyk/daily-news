@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T15:17:53.573533+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+        "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+        "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "AI Kids Toys Are Close to Extinction This Christmas",
+        "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+        "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+        "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+        "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+        "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+        "summary": "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the company has responded.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+        "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+        "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
+        "link": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
+        "summary": "A new teaser trailer for Spider-Man: Beyond the Spider-Verse suggests that Spider-Man: Brand New Day's Spidey Tracker post-credits scene was pointing at Miles Morales all along — and has sparked speculation that Miles may end up in the MCU.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+        "link": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+        "summary": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+        "link": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+        "summary": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
+        "link": "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
+        "summary": "Italian luxury streetwear brand GCDS is bringing the heat this winter with a special capsule collection in celebration of Pokémon’s 30th anniversary.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
+        "link": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+        "link": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+        "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Denis Villeneuve Prays Dunesday Will Be a 'Celebration of Cinema' After Dune: Part 3's Release Date Was Crashed by Avengers: Doomsday",
+        "link": "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday",
+        "summary": "Director Denis Villeneuve has made peace with Dune: Part 3 sharing a release date with Marvel's Avengers: Doomsday, saying he's at least hoping that the \"weekend will be a celebration of cinema.\"",
+        "source": "IGN News"
+      },
+      {
+        "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+        "link": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+        "summary": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Marvel's Wolverine Update Adds Expanded Combat Options, New Suit, Nightmare Trials, and More",
+        "link": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
+        "summary": "Marvel's Wolverine just got a free new update, revealing a new suit, a permadeath mode, and even \"expanded combat\" options.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Avengers: Doomsday Gets Special Anti-Piracy Collaboration at Japanese Movie Theaters",
+        "link": "https://www.ign.com/articles/avengers-doomsday-gets-special-anti-piracy-collaboration-at-japanese-movie-theaters",
+        "summary": "Avengers: Doomsday hits theaters this month, but moviegoers in Japan will get a special Avengers anti-piracy commercial too.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
+        "link": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+        "summary": "A live performance of GTA 6’s soundtrack is heading to The Game Awards 2026. Whether that means it’s French electronic dance duo Justice, who did the game’s original score, or artists who debuted tracks in the game isn’t clear just yet.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
+        "link": "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day",
+        "summary": "Sean Murray says that Light No Fire is still happening, and it's the \"most ambitious\" game Hello Games has ever done.",
+        "source": "IGN News"
+      },
+      {
+        "title": "More Previously Unseen Clips of Avengers: Doomsday Are Hitting the Internet",
+        "link": "https://www.ign.com/articles/more-previously-unseen-clips-of-avengers-doomsday-are-hitting-the-internet",
+        "summary": "More previously unseen clips of Avengers: Doomsday are hitting the internet as its official release date nears.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+        "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+        "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+        "summary": "LA used 100+ people and 2 helicopters in search for man.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+        "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+        "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+        "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+        "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Chrome will stop trusting popular HTTPS certificates in March",
+        "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+        "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Ars Live: How to make sure AI benefits society",
+        "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+        "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+        "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The European Space Agency is seeking its own human spaceflight program",
+        "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+        "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+        "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Research roundup: 6 cool science stories we almost missed",
+        "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+        "summary": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+        "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+        "summary": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "An unprecedented El Niño is making a bad climate situation worse",
+        "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+        "summary": "The weather pattern could push nearly 50 million more people into food insecurity.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+        "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+        "summary": "Help yourself to prizes by helping us raise money for good causes.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+        "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+        "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its …",
+        "source": "The Verge"
+      },
+      {
+        "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+        "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+        "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO …",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+        "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+        "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "summary": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "summary": "Trump said the pair discussed the economy and the labor market.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Cardano Falls 11% In Selloff",
+        "link": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-selloff-5068258",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Bitcoin slumps below $49k, crypto-exposed stocks fall amid AI security fears",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Bitcoin Falls 10% In Selloff",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-selloff-5068011",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Apertum Announces Tether Gold and Payment Initiatives as $APTM Rallies Over 10%",
+        "link": "https://www.investing.com/news/cryptocurrency-news/apertum-announces-tether-gold-and-payment-initiatives-as-aptm-rallies-over-10-5067826",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
+        "link": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Cassiar Gold prices private placement worth $3.53M",
+        "link": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T18:56:01.982240+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+        "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Energy Systems for the Future",
+        "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+        "summary": "",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "The Download: The retro tech revival and AI’s communication problem",
+        "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguar…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, in…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+        "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Canva’s new AI agent can design across its entire platform",
+        "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+        "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, v…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+        "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+        "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop o…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+        "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+        "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The Verge’s 2026 in review",
+        "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+        "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "New York Times sues SpaceX over Grok copyright infringement",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+        "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+        "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves",
+        "link": "https://www.ign.com/articles/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge-robert-pattinsons-batman-into-his-dc-universe-upsetting-matt-reeves",
+        "summary": "The Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Batman Director Matt Reeves Signs New Deal With Warner Bros. Following DC Studios Tensions",
+        "link": "https://www.ign.com/articles/the-batman-director-matt-reeves-signs-new-deal-with-warner-bros-following-dc-studios-tensions",
+        "summary": "Matt Reeves has signed a new deal to work with Warner Bros. following fears that his Batman trilogy would be abruptly canceled.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Jordan Peele's Next Movie Is Finally Preparing to Enter Production After Years of Delays",
+        "link": "https://www.ign.com/articles/jordan-peeles-next-movie-is-finally-preparing-to-enter-production-after-years-of-delays",
+        "summary": "Jordan Peele's next movie is finally preparing to begin filming, according to a new report.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist",
+        "link": "https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
+        "summary": "GTA 6, Resident Evil Requiem, and Mixtape are among 10 Best Game contenders as BAFTA unveils its 2027 Games Awards longlist of 60 titles",
+        "source": "IGN News"
+      },
+      {
+        "title": "Batman: Arkham Shadow, Iron Man VR Developer Camouflaj Returns After Splitting from Meta",
+        "link": "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
+        "summary": "Batman: Arkham Shadow developer Camouflaj is back in action as it has split from Meta to become an independent studio.",
+        "source": "IGN News"
+      },
+      {
+        "title": "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs",
+        "link": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs",
+        "summary": "Sony has reportedly given game developers until December 1, 2027 to submit their orders for physical discs before ending production in early 2028.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Marvel's Nova Movie Finds Its Director in Michael Waldron",
+        "link": "https://www.ign.com/articles/marvels-nova-movie-finds-its-director-in-michael-waldron",
+        "summary": "Marvel Studios has confirmed Loki and Doctor Strange in the Multiverse of Madness writer Michael Waldron as the director for its Nova movie.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+        "link": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+        "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Leon Kennedy, Lucia Caminos Enter Pornhub’s Top 10 Most-Searched Video Game Characters of 2026",
+        "link": "https://www.ign.com/articles/leon-kennedy-lucia-caminos-enter-pornhubs-top-10-most-searched-video-game-characters-of-2026",
+        "summary": "Leon Kennedy has officially made his way into the list of Pornhub’s most-searched video game characters of 2026, alongside newcomer Lucia Caminos thanks to her debut in GTA 6.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Godzilla x Kong: Supernova Trailer Reveals First Look at One of Sam Neill's Final Movies Amid Potential SpaceGodzilla Teases",
+        "link": "https://www.ign.com/articles/godzilla-x-kong-supernova-trailer-reveals-first-look-at-one-of-sam-neills-final-movies-amid-potential-spacegodzilla-teases",
+        "summary": "Legendary Pictures has released the first official trailer for Godzilla x Kong: Supernova, revealing a first look at one of Sam Neill's final roles and what looks a lot like SpaceGodzilla.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Now Playable Without a Console Via Samsung Smart TVs and Xbox Cloud Gaming",
+        "link": "https://www.ign.com/articles/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-and-xbox-cloud-gaming",
+        "summary": "It's no secret that millions of players are neck-deep in GTA 6's fictional Florida, as day-one sales alone were a staggering 32.5 million copies, making it the biggest launch in entertainment history. Demand for Grand Theft Auto 6 has been so strong that PS5 and Xbox Series X and Series S consoles h…",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6-Inspired App Lets You Send Your Significant Other on Real-Life Missions",
+        "link": "https://www.ign.com/articles/gta-6-inspired-app-lets-you-send-your-significant-other-on-real-life-missions",
+        "summary": "The GTA 6 Missions app, built by developer Jess Yin, lets you send your partner on real-life errands, with a Miami map and pink hearts.",
+        "source": "IGN News"
+      },
+      {
+        "title": "New Avengers: Doomsday Figure Reveals the Name of Doctor Doom's Green Latverian Witch",
+        "link": "https://www.ign.com/articles/new-avengers-doomsday-figure-reveals-the-name-of-doctor-dooms-green-latverian-witch",
+        "summary": "Hot Toys has showcased a new batch of Avengers: Doomsday figures, including revealing the name of Doctor Doom's green witch companion.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Magic the Gathering Is Getting Multiple Star Wars Sets, Starting in 2027",
+        "link": "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027",
+        "summary": "Magic: The Gathering has been going hard with its crossovers over the last few years, and now, Wizards of the Coast has finally announced the inevitable: Star Wars is coming to MTG.",
+        "source": "IGN News"
+      },
+      {
+        "title": "One of the Weirdest Games of the Last Six Years Is Coming to Apple Arcade",
+        "link": "https://www.ign.com/articles/one-of-the-weirdest-games-of-the-last-six-years-is-coming-to-apple-arcade",
+        "summary": "Bugsnax is heading to Apple Arcade as Bugsnax+ on January 7, 2027, with no new content. Young Horses also teased its next game.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+        "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+        "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+        "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+        "summary": "Microsoft hands migration control to IT administrators.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "US government loosens block on wind power approvals",
+        "link": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+        "summary": "The recent infrastructure law may be driving the approvals.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+        "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+        "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+        "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+        "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+        "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+        "summary": "NYT wants all Grok models trained on its articles destroyed.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+        "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "A tale of two production designs: Ramayana and Whalefall",
+        "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+        "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+        "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+        "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
+        "link": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
+        "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The EV market isn't getting a fair shake in America",
+        "link": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/",
+        "summary": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+        "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+        "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+        "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+        "summary": "These have a few neat tricks, but none are worth the price of admission.",
+        "source": "Ars Technica"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+        "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+        "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+        "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+        "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Peterson: Why this could be the last boring Fed meeting",
+        "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+        "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Bitcoin steady at $48k with Fed rate hike in focus; GameStop dumps all its coins",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Bitcoin muted at $46k with encryption upgrades, Fed in focus",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "AeroVironment rallies as record backlog and revenue lift earnings outlook",
+        "link": "https://seekingalpha.com/news/4680675-aerovironment-rallies-as-record-backlog-and-revenue-lift-earnings-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Biggest stock movers Wednesday: AVAV, LULU, and more",
+        "link": "https://seekingalpha.com/news/4680669-biggest-stock-movers-wednesday-avav-lulu-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

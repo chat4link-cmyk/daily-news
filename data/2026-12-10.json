@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T22:08:49.977116+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attem…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "The EV transition is coming. What happens to gas stations?",
+        "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+        "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Fraud prevention as a catalyst for growth",
+        "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "I wore Google’s trendy new AI glasses for a week",
+        "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+        "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+        "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The transition to post-quantum cryptography is urgent but confusing",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+        "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Google is rolling out its Gemini AI agent for work",
+        "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+        "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gem…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+        "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+        "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+        "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+        "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+        "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+        "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+        "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+        "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+        "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+        "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Control Resonant Gets Photo Mode, Story Mode, New Cosmetics, and QSSR for PS5 in 1.5 Update",
+        "link": "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
+        "summary": "Control Resonant just got a new update, adding a bunch of welcome features to Remedy’s Manhattan-based hack ‘n’ slash. Update 1.5 adds a Photo Mode, an easier difficulty option for players who just want to experience the story, and more. Check out the patch notes.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans",
+        "link": "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
+        "summary": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026",
+        "link": "https://www.ign.com/articles/disney-game-leak-appears-to-confirm-trailers-for-the-simpsons-hit-run-kingdom-hearts-4-and-more-at-the-game-awards-2026",
+        "summary": "Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, Marvel Rivals, and more are reportedly set to be shown at The Game Awards 2026, according to Disney listings on a website.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Batman and Bond Star Robert Pattinson Laughs Off Memes About Him 'Stealing' Roles From Other Actors",
+        "link": "https://www.ign.com/articles/robert-pattinson-laughs-off-social-media-memes-about-him-stealing-acting-jobs",
+        "summary": "Robert Pattinson has laughed off the memes claiming he’s \"stealing\" roles from other actors. Pattinson is currently both Batman and Bond, two of the most iconic pop culture protagonists of all time.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They’ve All Fallen in Love With Jason",
+        "link": "https://www.ign.com/articles/gta-6-82-year-old-player-retirement-home",
+        "summary": "82-year-old Jacqueline Bogais has taken to playing GTA 6 after losing her husband earlier this year.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Iman Vellani Officially Returns as Ms. Marvel in Avengers: Doomsday",
+        "link": "https://www.ign.com/articles/iman-vellani-officially-returns-as-ms-marvel-in-avengers-doomsday",
+        "summary": "The closer to Avengers: Doomsday's release we get, the more actors are confirmed to reprise their roles for the movie. This time, we have confirmation that Iman Vellani will return as Ms. Marvel in Doomsday.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Microsoft Leaks Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Ahead of The Game Awards 2026",
+        "link": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
+        "summary": "Microsoft has reportedly leaked a trailer and screenshots of the Star Wars: Knights of the Old Republic remake, which, given the timing, was probably set for a reveal at The Game Awards 2026 tonight.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Anthony Mackie and Simu Liu Reveal One of Their Marvel Castmates Wore a 'Fake Butt' in Avengers: Doomsday",
+        "link": "https://www.ign.com/articles/anthony-mackie-and-simu-liu-reveal-one-of-their-marvel-castmates-wore-a-fake-butt-in-avengers-doomsday",
+        "summary": "Anthony Mackie and Simu Liu exposed one of their castmates for wearing a prosthetic bum, crediting the built-in muscles of their superhero suit for making it look like they were draggin’ a wagon IRL.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+        "link": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+        "summary": "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
+        "link": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
+        "summary": "Travis Scott is filming a music video in Miami, and Manni L. Perez — the voice of Lucia Caminos from GTA 6 — is starring in it.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Butcher & Blackbird Movie Casts Gotham's David Mazouz as the Phantom Flayer",
+        "link": "https://www.ign.com/articles/butcher-blackbird-movie-casts-gothams-david-mazouz-as-the-phantom-flayer",
+        "summary": "Gotham's David Mazouz, Kieron Moore and Michael Bradway join the Butcher & Blackbird movie at Prime Video. Here's who they play and what we know.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Every Easter Egg We Found in the Sonic 4 Movie Trailer",
+        "link": "https://www.ign.com/articles/every-easter-egg-we-found-in-the-sonic-4-movie-trailer",
+        "summary": "The first trailer for Sonic 4 has been revealed, and fans are understandably losing their minds over the oodles of Easter eggs they’ve spotted in it.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Brandon Sanderson Explains the Best Way to Get Into the Wheel of Time Series",
+        "link": "https://www.ign.com/articles/brandon-sanderson-explains-the-best-way-to-get-into-the-wheel-of-time-book-series",
+        "summary": "\"The problem with the Wheel of Time is the first book is among the weakest of the whole series. And so you just have to be ready for that.\"",
+        "source": "IGN News"
+      },
+      {
+        "title": "Avengers: Doomsday Debuts New Battle Footage in a Real Housewives Crossover",
+        "link": "https://www.ign.com/articles/avengers-doomsday-debuts-new-battle-footage-in-a-real-housewives-crossover",
+        "summary": "Avengers: Doomsday has had an unexpected and somewhat bizarre crossover with the Real Housewives of Salt Lake City and New Jersey.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
+        "link": "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
+        "summary": "A new report claims GTA 6 Online is still roughly six months away from release, but it could take even longer.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+        "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+        "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Microsoft finally addresses years of complaints about Windows Search",
+        "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+        "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+        "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+        "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+        "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+        "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Google will spin up quantum computer at MIT in 2028",
+        "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+        "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+        "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+        "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+        "link": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+        "summary": "Has the sleeping giant of the US space industry finally awoken?",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+        "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+        "link": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "summary": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+        "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+        "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+        "link": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+        "summary": "Review calls emissions an “indisputable danger to human health.”",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+        "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "I wore Google’s trendy new AI glasses for a week",
+        "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+        "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
+        "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price",
+        "summary": "The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has many of the same specs, including the excellent rear cameras, but drops the unnecessary extra cost […]",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+        "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+        "summary": "The consumer price index was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+        "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Here is what changed in the new Fed statement",
+        "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+        "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+        "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Bitcoin slips back below $50k as post-Fed rebound stalls; CPI data in focus",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Wearable Devices names Eli Zamir CEO as Asher Dahan steps down",
+        "link": "https://seekingalpha.com/news/4681198-wearable-devices-names-eli-zamir-ceo-as-asher-dahan-steps-down?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "3 stocks to watch on Thursday: ADBE, AVGO, and CIEN",
+        "link": "https://seekingalpha.com/news/4681196-3-stocks-to-watch-on-thursday-adbe-avgo-and-cien?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

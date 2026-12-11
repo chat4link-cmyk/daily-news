@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T22:44:27.840921+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Four not-quite-breakthroughs that will shape 2027",
+        "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+        "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrou…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Meta’s Muse Charm is a little too cute",
+        "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+        "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regiona…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Cryptography for normies",
+        "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+        "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+        "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+        "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+        "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+        "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+        "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+        "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+        "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Fans React to Persona 6 Character Tease and Debate Whether We Saw the Velvet Room",
+        "link": "https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room",
+        "summary": "Persona 6 got a character tease at The Game Awards. It wasn’t much, but we got a PNG tease of the protagonist, who fans lovingly call “John Persona,” and some heavy guitar riffs for a sense of the tone and music, but little beyond that.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
+        "link": "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
+        "summary": "The KOTOR Remake is finally happened, but its story and characters are still relegated to the Star Wars Legends universe.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
+        "link": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
+        "summary": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation, launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the wor…",
+        "source": "IGN News"
+      },
+      {
+        "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+        "link": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
+        "summary": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
+        "link": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6",
+        "summary": "Warrants takes you to Ready or Not’s fictionalized L.A., Los Sueños, casting you as a lone warrants officer in a dystopian, underfunded police force to find out what happens before SWAT arrives on the scene and bumbles over a tripwire. The game’s tagline is: “No backup. No warning. No clean hands.”",
+        "source": "IGN News"
+      },
+      {
+        "title": "Why GTA 6 Fans Think an Easter Egg Hints at a GTA 4 Remaster or Liberty City Expansion",
+        "link": "https://www.ign.com/articles/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster-or-liberty-city-expansion",
+        "summary": "There's a pretty significant GTA 4 Easter egg in GTA 6, and some fans believe it may hint at a remaster or Liberty City expansion in the not-so-distant future.",
+        "source": "IGN News"
+      },
+      {
+        "title": "New Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players",
+        "link": "https://www.ign.com/articles/new-forza-horizon-6-expansion-is-set-on-okinawa-introduces-free-underglow-for-all-players",
+        "summary": "Forza Horizon 6: Racers Paradise features three new Time Attack circuits and the largest map for a Forza expansion to date.",
+        "source": "IGN News"
+      },
+      {
+        "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
+        "link": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+        "summary": "Grand Theft Auto 6 has won Game of the Year at The Game Awards 2026.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Sword & Fairy: The Twin Blades Coming to PlayStation and PC in 2027",
+        "link": "https://www.ign.com/articles/sword-fairy-the-twin-blades-coming-to-playstation-and-pc-in-2027",
+        "summary": "Fresh from The Game Awards 2026, we have the announcement of Sword & Fairy: The Twin Blades, a remake of Sword & Fairy 4 coming to PlayStation and PC via Steam and the Epic Games Store on May 28, 2027.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Game Awards 2026: Everything Announced",
+        "link": "https://www.ign.com/articles/the-game-awards-2026-everything-announced",
+        "summary": "Here's everything that was announced and revealed at The Game Awards 2026, including The Witcher 4, the Star Wars: Knights of the Old Republic Remake, BioShock Memento Mori, Judas, Injustice 3, God of War Laufey, Final Fantasy 7 Revelation, Kingdom Hearts 4, and so much more.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Game Awards 2026 Winners: The Full List",
+        "link": "https://www.ign.com/articles/the-game-awards-2026-winners-the-full-list",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Exclusive: Nakwon: Last Paradise Executive Producer Reveals More About the PvPvE Extraction Survival Game, Its Beta, and Release Window",
+        "link": "https://www.ign.com/articles/exclusive-nakwon-last-paradise-executive-producer-reveals-more-about-the-pvpve-extraction-survival-game-its-beta-and-release-window",
+        "summary": "Nakwon: Last Paradise is an upcoming PvPvE extraction survival game that sets players loose in Seoul, Korea, during a zombie apocalypse. It was just revealed during The Game Awards that it will be getting a beta test on March 10, 2027, and we were able to exclusively interview executive producer Kyu…",
+        "source": "IGN News"
+      },
+      {
+        "title": "Capcom Announces Ace Attorney Next Chapter in Development",
+        "link": "https://www.ign.com/articles/capcom-announces-ace-attorney-next-chapter-in-development",
+        "summary": "Capcom has announced that it is actively developing the next game in the Ace Attorney series.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
+        "link": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer",
+        "summary": "Star Wars: Knights of the Old Republic was officially revealed at The Game Awards after Microsoft had leaked its trailer and screenshots before the show.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Secret Level Season 2 Trailer Reveals Episodes Based on Halo, Warcraft, Slay the Spire, and Many More",
+        "link": "https://www.ign.com/articles/secret-level-season-2-trailer-reveals-episodes-based-on-halo-warcraft-slay-the-spire-and-many-more",
+        "summary": "The first trailer for Secret Level Season 2 is here and has revealed it will feature episodes based on Halo, Warcraft, Slay the Spire, and more.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+        "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+        "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The passport data of world leaders was exposed by flaws in border systems",
+        "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+        "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+        "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+        "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+        "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+        "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+        "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+        "summary": "Panos Panay hints at smart glasses and various form factors.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+        "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+        "summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+        "link": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+        "summary": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+        "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The 2027 Rivian R2 more than lives up to the hype",
+        "link": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+        "summary": "The electric midsize SUV goes right to the head of the pack.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+        "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+        "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+        "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+        "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Everything looks like GTA VI now",
+        "link": "https://www.theverge.com/entertainment/1054067/gta-6-real-world",
+        "summary": "Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the police that seem to be lurking around every corner. Or maybe you find yourself park…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Meta’s Muse Charm is a little too cute",
+        "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+        "source": "The Verge"
+      },
+      {
+        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warr…",
+        "source": "The Verge"
+      },
+      {
+        "title": "2026 was a year for the film nerds",
+        "link": "https://www.theverge.com/entertainment/1048359/film-2026",
+        "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not even aware of yet, could one day completely upend the way you experience movies. B…",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+        "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+        "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+        "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+        "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Piper Sandler downgrades Netflix to Neutral, cuts PT to $70",
+        "link": "https://seekingalpha.com/news/4681602-piper-sandler-downgrades-netflix-to-neutral-cuts-pt-to-70?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Meridian Holdings extends $3M common stock repurchase program to December 2027",
+        "link": "https://seekingalpha.com/news/4681661-meridian-holdings-extends-3m-common-stock-repurchase-program-to-december-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "American Vanguard receives non-compliance notice from NYSE",
+        "link": "https://seekingalpha.com/news/4681621-american-vanguard-receives-non-compliance-notice-from-nyse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Stock market mixed even as inflation worries linger",
+        "link": "https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "Oracle Q2 earnings on deck: Cloud revenue, cash burn in focus",
+        "link": "https://seekingalpha.com/news/4681656-oracle-q2-earnings-on-deck-cloud-revenue-cash-burn-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

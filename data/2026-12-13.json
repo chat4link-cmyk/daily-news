@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T21:00:27.513526+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+        "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
+        "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
+        "summary": "Bad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assistant\" to help him do it.",
+        "source": "IGN News"
+      },
+      {
+        "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
+        "link": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
+        "summary": "James Cameron has fired back against the claim that he has \"bad blood\" with Disney following the announcement of his new deal with Skydance.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'",
+        "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
+        "summary": "Charlie Cox knows Marvel could recast Daredevil but said the idea of someone else playing the part \"doesn't worry me.\"",
+        "source": "IGN News"
+      },
+      {
+        "title": "Al Leong, Martial Arts Movie Star From Die Hard and Lethal Weapon, Dead at 74",
+        "link": "https://www.ign.com/articles/al-leong-martial-arts-movie-star-from-die-hard-and-lethal-weapon-dead-at-74",
+        "summary": "Martial arts movie star Al Leong, known for appearances in classic '80s action movies like Die Hard and Lethal Weapon, has died at 74.",
+        "source": "IGN News"
+      },
+      {
+        "title": "I Really Want To Like Stage Tour But…",
+        "link": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/",
+        "summary": "Stage Tour is just an ok game that lacks the flair of its predecessor or the customization and community support of freeware games like Clone Hero.",
+        "source": "GameSpot"
+      },
+      {
+        "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
+        "link": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/",
+        "summary": "Like every previous entry in the franchise, Grand Theft Auto 6 has been marketed as a game that is largely about stealing cars, breaking the law, and outrunning the cops. So when I asked my boyfriend what he'd been getting up to in Vice City, I was a bit surprised to hear he hadn't been doing all th…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "The Chaotic Road Trip – Leonida Man: Chapter 2",
+        "link": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/",
+        "summary": "The Leonida Man is back and he's taking a road trip. Join Jason as he makes his way across the state, and causes some chaos on the way.",
+        "source": "GameSpot"
+      },
+      {
+        "title": "The Best PS5 Games Of 2026 According To Metacritic",
+        "link": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/",
+        "summary": "It's the sixth year of the PS5 era, but 2026 was challenging for Sony. Amid global instability and rising component costs, the PS5 became more expensive than ever, but several big games helped the hardware reach a milestone of 100 million units sold worldwide. Titles like GTA 6 and Resident Evil Req…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+        "link": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
+        "summary": "Ahead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there is a decent foundation here, Stage Tour lacks the flair of its predecessors and the community support of other projects …",
+        "source": "GameSpot"
+      },
+      {
+        "title": "All Hidden Bunker Locations In GTA 6",
+        "link": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/",
+        "summary": "The state of Leonida, inspired by Florida in the United States, hides many secrets in Grand Theft Auto 6 . Some of these are located in long-forgotten facilities of a bygone era. Others are found in fortified compounds of doomsday preppers. Many of these even require you to have the right code. We t…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
+        "link": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/",
+        "summary": "The world of Grand Theft Auto 6 is filled with dazzling lights, at least in major cities. Go out into the wilderness, and your environment might turn pitch black at night. That said, there’s something called the Powdered Sugar cheat, which brightens up your surroundings. However, you must discover a…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "All Fences In GTA 6 And What To Sell Them",
+        "link": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/",
+        "summary": "Across Leonida, certain NPCs will take whatever illegal goods you have, sell them, and immediately wire the cash from the sale into your BuckMe account. These NPCs are known as fences, and they're among the most important characters in Grand Theft Auto 6 . Whether you're breaking into bank vaults to…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+        "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+        "summary": "Phasmophobia 's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's annual festive event, Winter's Jest. Read more",
+        "source": "Eurogamer"
+      },
+      {
+        "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+        "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+        "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more",
+        "source": "Eurogamer"
+      },
+      {
+        "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+        "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+        "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on. Read more",
+        "source": "Eurogamer"
+      }
+    ],
+    "科技": [
+      {
+        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+        "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+        "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in thei…",
+        "source": "The Verge"
+      },
+      {
+        "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+        "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+        "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 …",
+        "source": "The Verge"
+      },
+      {
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughl…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Ledger tells Taproot users to move funds",
+        "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+        "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the who…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Boys Noize on his tech obsessions and investing in yourself",
+        "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+        "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We want…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Why the SpaceX-Tesla merger fell apart",
+        "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+        "summary": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as peopl…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+        "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+        "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching t…",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Value stocks outperform growth by widest margin since 2000 - WSJ",
+        "link": "https://seekingalpha.com/news/4681919-value-stocks-outperform-growth-by-widest-margin-since-2000---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+        "link": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

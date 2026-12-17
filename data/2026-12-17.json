@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T13:32:09.939655+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+        "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never been busier, but at the same time it feels awfully lonely out there. That might b…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Bots have taken over the internet. The data confirms it",
+        "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Modernizing enterprise infrastructure for AI",
+        "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+        "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Making data security an advantage in the AI era",
+        "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+        "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Introducing AI @ Work",
+        "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+        "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibau…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Photoshop and Lightroom will let you disable generative AI",
+        "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+        "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's d…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "AI shopping is glitchy, messy, and maybe great for business",
+        "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+        "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+        "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+        "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+        "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+        "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+        "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Wall Street Analyst Fears Avengers: Doomsday's Reception May Damage Performance of Future MCU Projects",
+        "link": "https://www.ign.com/articles/wall-street-analyst-fears-avengers-doomsdays-reception-may-damage-performance-of-future-mcu-projects",
+        "summary": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Marvel's brand going forward.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
+        "link": "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie",
+        "summary": "Early reviews for Avengers: Doomsday have painted the latest Marvel movie in a less-than-flattering light, to the point where fans are flocking to Google for help refunding their tickets.",
+        "source": "IGN News"
+      },
+      {
+        "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
+        "link": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
+        "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Channing Tatum Has One Requirement for Inde Navarrette’s Rogue",
+        "link": "https://www.ign.com/articles/channing-tatum-has-one-requirement-for-inde-navarrettes-rogue",
+        "summary": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Adam Scott Lands Voice Over Role for Droid in Star Wars: Starfighter",
+        "link": "https://www.ign.com/articles/adam-scott-lands-voice-over-role-for-droid-in-star-wars-starfighter",
+        "summary": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+        "link": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+        "summary": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
+        "link": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
+        "summary": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone. But rather than rest on its laurels, developer Grinding Gear Games already has a huge list of changes it's making to the game.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
+        "link": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
+        "summary": "Halo Studios boss Pierre Hintze has exited the company following big changes for the franchise.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Mega Man: Dual Override Gets April 23, 2027 Release Date",
+        "link": "https://www.ign.com/articles/mega-man-dual-override-gets-april-23-2027-release-date",
+        "summary": "Mega Man: Dual Override is launching on April 23, 2027, as revealed during a Mega Man Anniversary Special Stream from Capcom today.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
+        "link": "https://www.ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games",
+        "summary": "An ex-Bungie creative lead is returning to the Halo franchise under Activision's new studio, Methodical Games.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Obsession Is Getting Two New Special Edition 4K Steelbooks",
+        "link": "https://www.ign.com/articles/obsession-is-getting-two-new-special-edition-4k-steelbooks",
+        "summary": "",
+        "source": "IGN News"
+      },
+      {
+        "title": "Kai Cenat Convinced Robert Downey Jr. Tested Him For Possible Miles Morales Role After Viral Avengers: Doomsday Stream",
+        "link": "https://www.ign.com/articles/kai-cenat-convinced-robert-downey-jr-tested-him-for-possible-miles-morales-role-after-viral-avengers-doomsday-stream",
+        "summary": "After his viral live stream with the cast of Avengers: Doomsday, Kai Cenat revealed that Robert Downey Jr. pulled him to the side for a conversation that the influencer is convinced was a ‘test’ to see if he’s up for playing Miles Morales in a future Marvel movie.",
+        "source": "IGN News"
+      },
+      {
+        "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
+        "link": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
+        "summary": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Has Already Been Beaten in Under 24 Hours",
+        "link": "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent",
+        "summary": "Twitch streamer English_Ben just beat GTA 6 in about 21 hours and 38 minutes, making it the current world record.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
+        "link": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals",
+        "summary": "The last month or so has been painful for Nvidia, after its CEO Jensen Huang had to temporarily step down after admitting to a number of affairs, including one with Alice Huang, who has been accused of smuggling AI chips to China. Now, it is reported that Huang allegedly had even more affairs with f…",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+        "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+        "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+        "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+        "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Everyone's pivoting to military space—except this deep space startup",
+        "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+        "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+        "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "This compact 45W power bank with two built-in cables is down to $30",
+        "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+        "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+        "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+        "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Alexa is coming to the Amazon Photos app",
+        "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+        "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in …",
+        "source": "The Verge"
+      },
+      {
+        "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+        "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+        "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might t…",
+        "source": "The Verge"
+      },
+      {
+        "title": "I tested several cases for the Switch 2 and these are the best",
+        "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+        "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of […]",
+        "source": "The Verge"
+      },
+      {
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+        "source": "The Verge"
+      },
+      {
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Even Apple can’t make ‘health age’ a good idea",
+        "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+        "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimize…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+        "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+        "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, …",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+        "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "Bitcoin analysis: Key support levels and downside targets amid ongoing decline",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-analysis-key-support-levels-and-downside-targets-amid-ongoing-decline-93CH-5090134",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Margex Launches Prediction Markets for Event Trading Across Crypto, Sports, and Economics",
+        "link": "https://www.investing.com/news/cryptocurrency-news/margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-economics-5089585",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Goldman Sachs waives Musk lock-up on SpaceX shares for Trump accounts",
+        "link": "https://seekingalpha.com/news/4683634-goldman-sachs-waives-musk-lock-up-on-spacex-shares-for-trump-accounts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      },
+      {
+        "title": "U.S. refineries likely to slow down next year, lifting pump prices, Phillips 66 CEO says",
+        "link": "https://seekingalpha.com/news/4683631-us-refineries-likely-to-slow-down-next-year-which-could-lift-pump-prices?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}

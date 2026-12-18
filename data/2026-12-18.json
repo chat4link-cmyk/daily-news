@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T12:57:07.773315+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+        "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+        "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+        "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Why is the world so worried about China’s control of rare earths?",
+        "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+        "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you …",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips …",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both A…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+        "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+        "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+        "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+        "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+        "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+        "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+        "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+        "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+        "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+        "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Letitia Wright Reveals 'Hella Fight Scenes' Were Cut From Avengers: Doomsday",
+        "link": "https://www.ign.com/articles/letitia-wright-reveals-hella-fight-scenes-were-cut-from-avengers-doomsday",
+        "summary": "Letitia Wright revealed that multiple action scenes were cut from Avengers: Doomsday as the film continues to come under fire from poor reviews and angry fans.",
+        "source": "IGN News"
+      },
+      {
+        "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+        "link": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+        "summary": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
+        "link": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
+        "summary": "Paradox released Silk & Silver, yet another DLC for Crusader Kings 3 last month, and it immediately drew controversy when players found AI-authored events throughout the add-on. Paradox then doubled down, published a blog about AI, and now it turns out that using AI is mandatory for its employees.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Attack on Titan Live-Action Movie in the Works for Warner Bros.",
+        "link": "https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-warner-bros",
+        "summary": "Attack on Titan is getting the Hollywood treatment in the acclaimed anime series’ first-ever live-action adaptation in the West.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+        "link": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+        "summary": "Roblox's Giftsplosion event runs Dec. 17-31 with free avatar items, gift wrapping and three Unwrapping Days. Here's how the holiday event works.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+        "link": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+        "summary": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Why the Harry Potter TV Series Features Electricity While the Books and Movies Don't",
+        "link": "https://www.ign.com/articles/why-the-harry-potter-tv-series-features-electricity-while-the-books-and-movies-dont",
+        "summary": "The Harry Potter show puts electricity in Hogwarts. Here's the creators' 'lumos' explanation and how it fits the books' rule that magic disrupts tech.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Outlast Movie in the Works From NEON, JT Petty to Write Script",
+        "link": "https://www.ign.com/articles/outlast-movie-in-the-works-from-neon-jt-petty-to-write-script",
+        "summary": "A live-action Outlast movie is in the works from NEON, and its script is being penned by the game's original writer.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+        "link": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
+        "summary": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night.",
+        "source": "IGN News"
+      },
+      {
+        "title": "When Will PS6 Come Out? Sony Says PS5 Is Doing So Well, It Doesn't Need to 'Push a Generational Transition Aggressively'",
+        "link": "https://www.ign.com/articles/ps6-not-planned-for-a-while",
+        "summary": "When will PS6 come out? It sounds like it could be a way off, with Sony CEO Hiroki Totoki downplaying the need for a console transition any time soon.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
+        "link": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
+        "summary": "Preorders for the official GTA 6: Sports Trading Card Collection from Rockstar Games and Panini open soon, with limited boxes available at the IGN Store. Here's all the info you need to know.",
+        "source": "IGN News"
+      },
+      {
+        "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
+        "link": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
+        "summary": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
+        "link": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+        "summary": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
+        "link": "https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease",
+        "summary": "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards. The short trailer used in-game environment assets, and ended with a shot of rose petals falling through the night sky in front of a big bright moon.",
+        "source": "IGN News"
+      },
+      {
+        "title": "HBO's Harry Potter Potions Classroom Was Built on a Mission: Impossible Set",
+        "link": "https://www.ign.com/articles/hbos-harry-potter-potions-classroom-was-built-on-a-mission-impossible-set",
+        "summary": "IGN's Harry Potter HBO set visit revealed the Potions classroom was built on Leavesden's 'Tank,' where Mission: Impossible has also filmed.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+        "summary": "OpenAI canceled plans to unveil the gadget this year.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Celebrate the holidays with this nanoscale Christmas tree",
+        "link": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+        "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+        "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+        "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+        "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+        "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+        "summary": "TikTok plans to appeal the Digital Services Act ruling.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+        "link": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+        "summary": "Is it worth putting some extra power into a standard commuter bike package?",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Caution: That typeface could be hazardous to your driving",
+        "link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+        "summary": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+        "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+        "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+        "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+        "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Science Corp. is making a \"living\" brain implant",
+        "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+        "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "ESA member states approve 1% of funding required for human spaceflight program",
+        "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+        "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Open models had a moment this year: Here's what you need to know about them.",
+        "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "summary": "Experts explain why open models don’t work quite like open source software.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr…",
+        "source": "The Verge"
+      },
+      {
+        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+        "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+        "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push n…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+        "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+        "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publ…",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+        "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+        "source": "CNBC Markets"
+      },
+      {
+        "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+        "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+        "source": "CNBC Markets"
+      }
+    ]
+  }
+}

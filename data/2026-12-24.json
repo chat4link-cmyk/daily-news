@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T13:46:41.216896+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "The problem with crop-based jet fuel",
+        "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-fri…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "See the data behind our investigation of deaths at the border",
+        "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+        "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "The Download: Science’s existential AI crisis and the right to know",
+        "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "This astrophysicist’s techniques could reveal the very first stars",
+        "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+        "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”  But it was here—as a postdoc…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Claude is refusing to do a ton of math now",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Friend’s AI pendant is now $999 per month",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+        "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Meta is glasslighting me on smart glasses privacy",
+        "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+        "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hid…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "No human in the loop",
+        "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "This $99 phone has a vibe-codable OS",
+        "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+        "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+        "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+        "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+        "link": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+        "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+        "link": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+        "summary": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+        "link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+        "summary": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+        "source": "IGN News"
+      },
+      {
+        "title": "'I'm Trying to Get Into the Mind of Those Guys' — Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday",
+        "link": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
+        "summary": "Jonathan Majors says he’s keen on seeing Avengers: Doomsday and is supportive of the movie, despite his dramatic exit from the MCU as Kang the Conqueror.",
+        "source": "IGN News"
+      },
+      {
+        "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
+        "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
+        "summary": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World First. Ahead of the season start, Team Liquid's raid leader has described how the team is using AI to prepare for the next raid.",
+        "source": "IGN News"
+      },
+      {
+        "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+        "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+        "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
+        "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+        "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
+        "source": "IGN News"
+      },
+      {
+        "title": "Obsession Director Curry Barker's Next Movie, Anything But Ghosts, Has a Hilarious Easter Egg in Its First Trailer",
+        "link": "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer",
+        "summary": "If you’ve seen the trailer for Curry Barker’s next movie, Anything But Ghosts, you probably spotted The Polterguys’ business card at the very beginning, which has a QR code on it (along with a cute illustration of a cartoon ghost).",
+        "source": "IGN News"
+      },
+      {
+        "title": "OpenAI Counters 'Speculation' That Sam Altman Is Spending Millions Upgrading His Compound to Prepare for an AI Doomsday",
+        "link": "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse",
+        "summary": "Sam Altman, who famously joked about AI ending the world, is spending millions of dollars to build a bunker at his Napa Valley property.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Avengers: Secret Wars Directors Are Confident It Will Release Next December",
+        "link": "https://www.ign.com/articles/avengers-secret-wars-directors-are-confident-it-will-release-next-december",
+        "summary": "The directors of Avengers: Secret Wars have expressed confidence that the film will hit theaters in December, despite concerns about a possible delay.",
+        "source": "IGN News"
+      },
+      {
+        "title": "After Critical Mauling, Doomsday Director Says 'People Forget Sometimes' That Avengers Movies Are for Kids",
+        "link": "https://www.ign.com/articles/russo-brothers-avengers-doomsday-made-for-children",
+        "summary": "The Russo brothers have said \"people forget sometimes\" that Avengers: Doomsday and indeed all the Avengers movies are kids' films designed to appeal to 10-year-olds, amid negative reviews from critics.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
+        "link": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+        "summary": "Jurassic Park: Survival was announced three years ago at The Game Awards, and we've hardly had any updates since (save for an internal Q&A released six months later in June 2024). There have been no in-game screenshots, no gameplay trailers, and no one outside of developer and publisher Saber Intera…",
+        "source": "IGN News"
+      },
+      {
+        "title": "Peanuts Creator Charles Schulz Wanted a Classical Score for A Charlie Brown Christmas. The Producer Talked Him Into Jazz",
+        "link": "https://www.ign.com/articles/a-charlie-brown-christmas-jazz-soundtrack-origin-story",
+        "summary": "A Charlie Brown Christmas' score is the best-selling jazz album ever, but Lee Mendelson's sons reveal it almost had no jazz at all. Here's how it got made.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The 54th Annual Saturn Awards Date Revealed, IGN to Livestream the Show Worldwide",
+        "link": "https://www.ign.com/articles/the-54th-annual-saturn-awards-date-revealed-ign-to-livestream-the-show-worldwide",
+        "summary": "The Academy of Science Fiction, Fantasy, and Horror Films have announced that the 54th Annual Saturn Awards will take place on March 7, 2027, and that IGN will be livestreaming the event worldwide.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Avengers: Doomsday as It Currently Exists 'Is the Director's Cut,' the Russo Brothers Insist",
+        "link": "https://www.ign.com/articles/avengers-doomsday-as-it-currently-exists-is-the-directors-cut-the-russo-brothers-insist",
+        "summary": "Don't hold your breath for a Director's Cut of Avengers: Doomsday — the Russo Brothers insist it doesn't exist.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs",
+        "link": "https://www.ign.com/articles/path-of-exile-2-patch-notes-published-early-and-immediately-pulled-but-it-seems-like-they-fix-one-of-the-games-most-annoying-bugs",
+        "summary": "Path of Exile 2 is still riding an incredibly successful launch, but now that we're about two weeks into the new league, a new update is on the way. However, it seems the patch notes were accidentally published early.",
+        "source": "IGN News"
+      }
+    ],
+    "科技": [
+      {
+        "title": "In Memoriam: Clint Eastwood",
+        "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+        "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+        "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+        "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "One of the most intricate planetary missions ever stung by its own complexity",
+        "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+        "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+        "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+        "summary": "Without good prompts, AI writes too many words too quickly.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Hundreds of papers include randomly generated data",
+        "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+        "summary": "Only a subset of cases present the random data as genuine, though.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Roku's home screen is recommending Fox apps following acquisition",
+        "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+        "summary": "Users can opt out of recommendations.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "US AI regulations, from principles to (a lack of) actions",
+        "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+        "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+        "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+        "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+        "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+        "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Slate starts truck production, says deliveries will start in 2026",
+        "link": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+        "summary": "Now it’s time to see how many of those preorders turn into real orders.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+        "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+        "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Ars Technica's top video games of 2026",
+        "link": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+        "summary": "Wait, were there games released this year that weren't GTA VI ?",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+        "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+        "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devic…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+        "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+        "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliv…",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+        "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+        "source": "CNBC Markets"
+      }
+    ]
+  }
+}

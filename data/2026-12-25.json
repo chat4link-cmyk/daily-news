@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T13:37:31.333278+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "AI is giving people an extreme case of future shock",
+        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The night sky is not your server farm",
+        "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+        "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+        "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+        "source": "Wired AI"
+      },
+      {
+        "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+        "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+        "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
+        "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
+        "summary": "Directors the Russo Brothers have fueled speculation online after Avengers: Doomsday left the fate of a few much-loved MCU characters up in the air.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
+        "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
+        "summary": "Avengers: Doomsday directors Joe and Anthony Russo said they have an off-screen explanation for what Doctor Doom's failed experiment was, but fans wish they had just included it in the movie.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
+        "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
+        "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+        "link": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+        "summary": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
+        "source": "IGN News"
+      },
+      {
+        "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
+        "link": "https://www.ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts",
+        "summary": "OpenAI's full report on the AI agents who were encouraged to generate \"art\" and pursue relationships makes for a bizarre read.",
+        "source": "IGN News"
+      },
+      {
+        "title": "OpenAI Investor Amazon Ditched Sam Altman Biopic Artificial After CEO Watched It, Report Claims",
+        "link": "https://www.ign.com/articles/artificial-dropped-by-amazon-ceo-andy-jassy",
+        "summary": "A new report says that Amazon ditched Sam Altman biopic Artificial after its CEO watched the movie.",
+        "source": "IGN News"
+      },
+      {
+        "title": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
+        "link": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Pets. Everyone loves them, and video games give us plenty of opportunities to meet some unforgettable animal companions. This year's releases feature everything fro…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Mixtape Is A Reminder That You Never Really Stop Growing Up",
+        "link": "https://www.gamespot.com/articles/mixtape-is-a-reminder-that-you-never-really-stop-growing-up/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Growing up in a small town in the middle of nowhere comes with a special kind of grief. You want so desperately to graduate high school, move out, and become your o…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "The Best 2026 Games No One Is Talking About",
+        "link": "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/",
+        "summary": "The GameSpot staff shares some of their favorite games that not enough people are talking about in 2026 including Tomadachi Life: Living the Dream, Queen's Domain and more!",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
+        "link": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
+        "summary": "Marathon was easily one of my favorite games earlier this year, until suddenly, it wasn’t. While extraction shooter rival Arc Raiders felt like a PvE survival game with PvP potential, its focus on the former made dropping into matches feel less terrifying and made me more likely to bring in stronger…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Fire Emblem: Fortune’s Weave Changed How I Think About My Army",
+        "link": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I usually reset Fire Emblem battles the moment a character falls. I've spent too much time getting to know my soldiers and building relationships between them to le…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+        "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+        "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many polished and well-received games. Read more",
+        "source": "Eurogamer"
+      },
+      {
+        "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+        "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+        "summary": "As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and beloved ROM website Vimm's Lair. Read more",
+        "source": "Eurogamer"
+      },
+      {
+        "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+        "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+        "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
+        "source": "Eurogamer"
+      },
+      {
+        "title": "With a single line of dialogue, Fire Emblem Fortune's Weave has changed the way I play games for good",
+        "link": "https://www.eurogamer.net/fire-emblem-fortunes-weave-best-of-2026",
+        "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Fire Emblem: Fortune's Weave gets emotional, catching Dom by surprise. Read more",
+        "source": "Eurogamer"
+      }
+    ],
+    "科技": [
+      {
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+        "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+        "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+        "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+        "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For inst…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to im…",
+        "source": "The Verge"
+      },
+      {
+        "title": "The night sky is not your server farm",
+        "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having…",
+        "source": "The Verge"
+      },
+      {
+        "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+        "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+        "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other compan…",
+        "source": "The Verge"
+      },
+      {
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+        "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 244 # Comments: 70",
+        "source": "Hacker News Front Page"
+      },
+      {
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "link": "https://calif.io/research/airdrop",
+        "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 221 # Comments: 69",
+        "source": "Hacker News Front Page"
+      },
+      {
+        "title": "Roc is sans-io",
+        "link": "https://arjunbajaj.com/roc-is-sans-io/",
+        "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 115 # Comments: 16",
+        "source": "Hacker News Front Page"
+      }
+    ],
+    "金融市场": []
+  }
+}

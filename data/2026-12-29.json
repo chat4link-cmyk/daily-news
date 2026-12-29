@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T14:51:41.710072+08:00",
+  "categories": {
+    "AI": [
+      {
+        "title": "This invisible light could make indoor air safer",
+        "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "What’s next in space for 2027",
+        "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s…",
+        "source": "MIT Technology Review – AI"
+      },
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "I’m ready to hand my inbox over to AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The year AI broke our faith in the written world",
+        "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "The AI race to where?",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an…",
+        "source": "The Verge – AI"
+      },
+      {
+        "title": "Math Drama Is Officially the Sexiest Drama",
+        "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+        "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+        "source": "Wired AI"
+      },
+      {
+        "title": "The Most Dangerous People on the Internet in 2026",
+        "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+        "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+        "source": "Wired AI"
+      }
+    ],
+    "游戏": [
+      {
+        "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+        "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+        "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+        "link": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+        "summary": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+        "link": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+        "summary": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
+        "link": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
+        "summary": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records in the process.",
+        "source": "IGN News"
+      },
+      {
+        "title": "Dexter Actor Michael C. Hall Says Season 4 Finale Would've Been a Perfect Ending for the Series",
+        "link": "https://www.ign.com/articles/dexter-actor-michael-c-hall-says-season-4-finale-wouldve-been-a-perfect-ending-for-the-series",
+        "summary": "Dexter actor Michael C. Hall believes the Season 4 finale would've made for a perfect ending to the entire show.",
+        "source": "IGN News"
+      },
+      {
+        "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+        "link": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+        "summary": "PlayStation has just notified users of a privacy policy update that allows Sony to utilize their personal information for \"developing and training\" AI – but the changes were put into effect months ago.",
+        "source": "IGN News"
+      },
+      {
+        "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+        "link": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+        "summary": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\"",
+        "source": "IGN News"
+      },
+      {
+        "title": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+        "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+        "summary": "PlayStation is being publicly mocked yet again after one of its official accounts told players it's OK to throw away their PS5 console's box despite Sony's own return policy suggesting the opposite.",
+        "source": "IGN News"
+      },
+      {
+        "title": "One Of The Year’s Best Scares Comes From A Game You Would Never Expect",
+        "link": "https://www.gamespot.com/articles/one-of-the-years-best-scares-comes-from-a-game-you-would-never-expect/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Mina the Hollower is not particularly horrifying. The streets of Ossex, its central city, have an eerie and spooky atmosphere, but it's undercut by the darkly comed…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Rhythm Heaven Groove Has The Best Use Of The Letter A Ever",
+        "link": "https://www.gamespot.com/articles/rhythm-heaven-groove-has-the-best-use-of-the-letter-a-ever/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. No game made me laugh this year more than Rhythm Heaven Groove . This rhythm game was packed to the brim with bits and gags that are pretty unusual, even for a comp…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Gaming’s Best Side Characters In 2026",
+        "link": "https://www.gamespot.com/videos/gamings-best-side-characters-in-2026/",
+        "summary": "The GameSpot staff share their thoughts on who the best 2026 gaming side character was. From Cal Hampton in GTA 6, to Anca from The Blood of Dawnwalker to Zoe from Control Resonant. Share who your favorite side character was this year in the comments below.",
+        "source": "GameSpot"
+      },
+      {
+        "title": "Call Of Duty: Modern Warfare 4 Is The Best Far Cry Game Ubisoft Never Made",
+        "link": "https://www.gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. When Far Cry 3 first released back in 2012 at the tail end of the seventh console generation, it felt like the future. The tropical island adventure was a statement…",
+        "source": "GameSpot"
+      },
+      {
+        "title": "2026’s Best Games Showed AI For The Villain It Truly Is",
+        "link": "https://www.gamespot.com/articles/2026s-best-games-showed-ai-for-the-villain-it-truly-is/",
+        "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Spoilers for 007 First Light, Pragmata, Denshattack, Virtue and a Sledgehammer, Metal Gear Solid: Peace Walker, and Metal Gear Solid 4: Guns of the Patriots ahead. …",
+        "source": "GameSpot"
+      },
+      {
+        "title": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+        "link": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+        "summary": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
+        "source": "Eurogamer"
+      },
+      {
+        "title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+        "link": "https://www.eurogamer.net/pokemon-winds-waves-development-going-strong-gameplay-leak",
+        "summary": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window. Read more",
+        "source": "Eurogamer"
+      }
+    ],
+    "科技": [
+      {
+        "title": "Trump's attempts to prop up coal aren't working",
+        "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Scientists turned fish cells into lasers",
+        "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Why zombie-ant corpses linger longer",
+        "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+        "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "2026 was the year that AI changed security forever",
+        "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "TV Technica: Our picks for best 2026 shows",
+        "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+        "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+        "source": "Ars Technica"
+      },
+      {
+        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best pri…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+        "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv…",
+        "source": "The Verge"
+      },
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat…",
+        "source": "The Verge"
+      },
+      {
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with A…",
+        "source": "The Verge"
+      },
+      {
+        "title": "I’m ready to hand my inbox over to AI",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+        "source": "The Verge"
+      },
+      {
+        "title": "The year AI broke our faith in the written world",
+        "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely…",
+        "source": "The Verge"
+      },
+      {
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […",
+        "source": "The Verge"
+      },
+      {
+        "title": "The AI race to where?",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an…",
+        "source": "The Verge"
+      }
+    ],
+    "金融市场": [
+      {
+        "title": "Bitcoin climbs above $49,000 as Asia stocks rebound, but spot demand lags",
+        "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Coinbase stock dips premarket after Christmas Day cyberattack",
+        "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+        "summary": "",
+        "source": "Investing.com Gold"
+      },
+      {
+        "title": "Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI",
+        "link": "https://seekingalpha.com/news/4687063-asia-markets-advance-on-chipmaker-rebound-eased-cuba-tensions-ahead-of-china-pmi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "summary": "",
+        "source": "Seeking Alpha"
+      }
+    ]
+  }
+}
